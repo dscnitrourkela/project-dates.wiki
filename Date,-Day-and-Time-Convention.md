@@ -22,11 +22,11 @@ Sample String: `2019-08-05T02:50:49.637Z`
   }
 }
 ```
-In the database, it will be
-day: Number
+- In the database, it will be
+`day: Number`
 
-**Example**
-day: 1
+**Example** <br>
+day: 1 <br>
 This would mean the day is Monday
 
 0 corresponds to Sunday and 6 to Saturday. 
