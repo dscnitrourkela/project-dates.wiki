@@ -12,7 +12,7 @@ Sample String: `2019-08-05T02:50:49.637Z`
 - Timezone if needed can either be processed on API code or on client-side as per the case. 
 
 ### When the day is to be stored
-- Use the following convention
+- Use the following convention for schema
 ```
 {
   day:{
@@ -22,6 +22,13 @@ Sample String: `2019-08-05T02:50:49.637Z`
   }
 }
 ```
+In the database, it will be
+day: Number
+
+**Example**
+day: 1
+This would mean the day is Monday
+
 0 corresponds to Sunday and 6 to Saturday. 
 
 **NOTE** : Storing in UTC timezone may require time conversion, check the case and do it to make sure data is stored in UTC timezone
